@@ -1,0 +1,20 @@
+/* Custom CSS for common effects and ensuring full screen coverage */
+
+/* Style for lifting effect on hover, applied using the 'hover-lift' class */
+.hover-lift { 
+    /* Smooth transition for all properties */
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hover-lift:hover { 
+    /* Lifts the element up slightly */
+    transform: translateY(-5px); 
+    /* Applies a subtle shadow for depth */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15); 
+}
+
+/* Fix for full-height background image in the Hero section */
+.h-full-viewport {
+    /* Ensures the element covers the entire vertical space of the screen */
+    height: 100vh;
+}
